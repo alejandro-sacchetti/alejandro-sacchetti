@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- <img src="banner.png" alt="Alejandro Sacchetti — High Voltage & Software Engineering" width="100%" /> -->
+  <img src="banner.png" alt="Alejandro Sacchetti — High Voltage & Software Engineering" width="100%" />
   <h1>Hi, I'm Alejandro Sacchetti</h1>
   <p><strong>Senior Electrical Engineer (20+ years in HV Substations &amp; P&amp;C) &amp; Python Developer</strong><br/>Based in Gijón, Spain · Bridging high-voltage power systems with modern software automation.</p>
 
